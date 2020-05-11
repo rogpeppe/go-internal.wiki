@@ -18,3 +18,4 @@ Please feel free to add to this list following the same pattern:
 * [`github.com/myitcv/gobin`](https://github.com/myitcv/gobin): [bootstrap](https://github.com/myitcv/gobin/blob/master/script_test.go) • [scripts](https://github.com/myitcv/gobin/tree/master/testdata)
 * [`github.com/myitcv/gopherjs`](https://github.com/myitcv/gopherjs): [bootstrap](https://github.com/myitcv/gopherjs/blob/master/script_test.go) • [scripts](https://github.com/myitcv/gopherjs/tree/master/testdata)
 * [`github.com/govim/govim`](https://github.com/govim/govim): [bootstrap](https://github.com/govim/govim/blob/6236474c3ac70b34dfee8591a8f35215210fe17d/cmd/govim/main_test.go#L49) • [scripts](https://github.com/govim/govim/tree/master/cmd/govim/testdata)
+* [`github.com/twpayne/chezmoi`](https://github.com/twpayne/chezmoi): [bootstrap](https://github.com/twpayne/chezmoi/blob/master/main_test.go) • [scripts](https://github.com/twpayne/chezmoi/tree/master/testdata/scripts)
